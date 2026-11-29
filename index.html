@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Ally Studio is an accessibility-focused product engineering studio helping teams assess, remediate, and build inclusive mobile and cross-platform experiences.">
-  <meta name="theme-color" content="#020a3b">
+  <meta name="color-scheme" content="dark light">
   <meta property="og:title" content="Ally Studio — Accessible Product Engineering">
   <meta property="og:description" content="Accessibility expertise that reaches design, engineering, QA, and delivery.">
   <title>Ally Studio — Accessible Product Engineering</title>
@@ -14,23 +14,23 @@
   <a class="skip-link" href="#main">Skip to main content</a>
 
   <header class="site-header" id="top">
-    <a class="brand" href="#top" aria-label="Ally Studio, home">
-      <span class="brand-mark" aria-hidden="true">A</span>
-      <span class="brand-name"><strong>Ally</strong><small>studio</small></span>
+    <a class="brand" href="#top">
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="assets/ally-logo.png">
+        <img src="assets/ally-logo-dark.png" alt="Ally Studio" width="169" height="101">
+      </picture>
     </a>
     <nav aria-label="Primary navigation">
-      <a href="#services">Services</a>
-      <a href="#approach">Approach</a>
-      <a href="#experience">Experience</a>
-      <a class="nav-cta" href="#contact">Start a conversation</a>
+      <a href="#about">About</a>
+      <a href="#experience">Portfolio</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy-block">
-        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Accessibility-first product engineering</p>
-        <h1 id="hero-title">Build products that include <em>more people.</em></h1>
+        <h1 id="hero-title">Build products that include more people.</h1>
         <p class="hero-copy">Ally Studio helps organizations assess, remediate, and build accessible mobile and cross-platform products. We connect accessibility strategy to the engineering decisions that make it real.</p>
         <div class="hero-actions">
           <a class="button primary" href="#assessment">Explore our assessment</a>
@@ -39,22 +39,22 @@
       </div>
 
       <aside class="hero-signal" aria-label="Ally Studio accessibility model">
-        <div class="brand-canvas" aria-hidden="true">
-          <img src="assets/ally-mark.jpg" alt="">
-        </div>
         <p class="signal-label">Our accessibility model</p>
         <div class="signal-core">
           <span>Accessible by design</span>
           <strong>Product + Design + Engineering + QA</strong>
         </div>
         <ul>
-          <li><span aria-hidden="true">01</span> Explicit behavior</li>
-          <li><span aria-hidden="true">02</span> Assistive-tech validation</li>
-          <li><span aria-hidden="true">03</span> Maintainable implementation</li>
+          <li>Explicit behavior</li>
+          <li>Assistive-tech validation</li>
+          <li>Maintainable implementation</li>
         </ul>
       </aside>
+    </section>
 
-      <ul class="proof-list" aria-label="Core capabilities">
+    <section class="capabilities" aria-labelledby="capabilities-title">
+      <h2 id="capabilities-title">Core capabilities</h2>
+      <ul class="proof-list">
         <li><strong>Mobile accessibility</strong><span>VoiceOver, TalkBack, semantics, focus</span></li>
         <li><strong>Product engineering</strong><span>Flutter, iOS, Android, web, APIs</span></li>
         <li><strong>Spec-driven delivery</strong><span>Requirements that become testable behavior</span></li>
@@ -62,7 +62,35 @@
       </ul>
     </section>
 
-    <section class="statement" aria-labelledby="statement-title">
+    <section class="assessment" id="assessment" aria-labelledby="assessment-title">
+      <div class="assessment-intro">
+        <p class="kicker">A clear first engagement</p>
+        <h2 id="assessment-title">Flutter Mobile Accessibility Assessment</h2>
+        <p>A focused engagement for teams that need to understand the accessibility of a Flutter product, establish priorities, and move from findings to implementation.</p>
+        <div class="assessment-fit">
+          <h3>Best suited for</h3>
+          <ul>
+            <li>Products preparing for launch or an accessibility review</li>
+            <li>Teams with audit findings but unclear technical next steps</li>
+            <li>Organizations establishing an accessibility baseline</li>
+            <li>Flutter teams that need framework-specific guidance</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="deliverable-panel">
+        <p class="panel-label">What your team receives</p>
+        <ol>
+          <li><span>01</span><div><strong>Scope and journey map</strong><p>Agreed platforms, flows, assistive technologies, test conditions, and success criteria.</p></div></li>
+          <li><span>02</span><div><strong>Evidence-based findings</strong><p>Reproduction steps, user impact, affected behavior, and supporting evidence.</p></div></li>
+          <li><span>03</span><div><strong>Prioritized remediation plan</strong><p>Severity, effort signals, dependencies, recommended order, and Flutter-specific direction.</p></div></li>
+          <li><span>04</span><div><strong>Technical readout</strong><p>A working session with Product, Design, QA, and Engineering to align on decisions.</p></div></li>
+          <li><span>05</span><div><strong>Optional implementation support</strong><p>Remediation, code review, component patterns, and regression validation.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="statement" id="about" aria-labelledby="statement-title">
       <p class="kicker">Why Ally exists</p>
       <h2 id="statement-title">Accessibility should not live in a report that engineering receives too late.</h2>
       <div class="statement-copy">
@@ -130,34 +158,6 @@
             <li>Reusable checklists and working agreements</li>
           </ul>
         </article>
-      </div>
-    </section>
-
-    <section class="assessment" id="assessment" aria-labelledby="assessment-title">
-      <div class="assessment-intro">
-        <p class="kicker">A clear first engagement</p>
-        <h2 id="assessment-title">Flutter Mobile Accessibility Assessment</h2>
-        <p>A focused engagement for teams that need to understand the accessibility of a Flutter product, establish priorities, and move from findings to implementation.</p>
-        <div class="assessment-fit">
-          <h3>Best suited for</h3>
-          <ul>
-            <li>Products preparing for launch or an accessibility review</li>
-            <li>Teams with audit findings but unclear technical next steps</li>
-            <li>Organizations establishing an accessibility baseline</li>
-            <li>Flutter teams that need framework-specific guidance</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="deliverable-panel">
-        <p class="panel-label">What your team receives</p>
-        <ol>
-          <li><span>01</span><div><strong>Scope and journey map</strong><p>Agreed platforms, flows, assistive technologies, test conditions, and success criteria.</p></div></li>
-          <li><span>02</span><div><strong>Evidence-based findings</strong><p>Reproduction steps, user impact, affected behavior, and supporting evidence.</p></div></li>
-          <li><span>03</span><div><strong>Prioritized remediation plan</strong><p>Severity, effort signals, dependencies, recommended order, and Flutter-specific direction.</p></div></li>
-          <li><span>04</span><div><strong>Technical readout</strong><p>A working session with Product, Design, QA, and Engineering to align on decisions.</p></div></li>
-          <li><span>05</span><div><strong>Optional implementation support</strong><p>Remediation, code review, component patterns, and regression validation.</p></div></li>
-        </ol>
       </div>
     </section>
 
@@ -263,9 +263,14 @@
   </main>
 
   <footer>
-    <div class="footer-brand"><span class="brand-mark" aria-hidden="true">A</span><span class="brand-name"><strong>Ally</strong><small>studio</small></span></div>
+    <div class="footer-brand">
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="assets/ally-logo.png">
+        <img src="assets/ally-logo-dark.png" alt="Ally Studio" width="169" height="101">
+      </picture>
+    </div>
     <p>Accessible product engineering for mobile and cross-platform experiences.</p>
-    <p>© 2026 Ally Studio. Built with semantic HTML, visible focus, resilient layouts, reduced-motion support, and no tracking.</p>
+    <p>© 2026 Ally Studio.</p>
   </footer>
 </body>
 </html>
