@@ -3,8 +3,7 @@
   --navy: #020a3b;
   --violet: #6f58c9;
   --teal: #1f848e;
-  --pink: #ed1d4a;
-  --action: #d51141;
+  --coral: #ed1d4a;
   --background: var(--navy);
   --text: #fff;
   --muted: #d8d9e8;
@@ -77,12 +76,12 @@ nav a + a::before {
   height: .25rem;
   margin-inline-end: clamp(.6rem, 2vw, 1.65rem);
   border-radius: 50%;
-  background: var(--pink);
+  background: var(--coral);
 }
 
 main { width: min(75%, 67rem); margin-inline: auto; }
 main > section { margin-block: clamp(3.5rem, 9vw, 8rem); }
-.hero, .assessment {
+.hero, .assessment, .design {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, .95fr);
   align-items: center;
@@ -130,7 +129,13 @@ p { margin: 0 0 1rem; }
   text-align: center;
   text-decoration: none;
 }
-.button.primary { background: var(--action); border-color: var(--action); color: #fff; }
+.button.primary {
+  background: var(--coral);
+  border-color: var(--coral);
+  color: #fff;
+  font-size: max(1.1875rem, 19px);
+  line-height: 1.25;
+}
 .button:hover { text-decoration: underline; }
 
 .capabilities h2 { font-size: 1rem; }
@@ -147,6 +152,19 @@ p { margin: 0 0 1rem; }
   list-style: none;
 }
 .proof-list span { display: block; color: #d8d9e8; font-size: .9rem; }
+.design {
+  padding-block: clamp(1.25rem, 4vw, 3rem);
+  border-block: 2px solid var(--violet);
+}
+.design-example {
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 2px solid var(--teal);
+  border-radius: 1.25rem;
+  background: var(--surface);
+}
+.design-example ul { margin: 0; padding-inline-start: 1.25rem; }
+.design-example li + li { margin-top: .75rem; }
+.design-example li::marker { color: var(--coral); }
 .assessment { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); }
 .assessment-fit { margin-top: 1.5rem; }
 .deliverable-panel, .service-card, .principles article, .experience-card, .team-model, .audience-grid article {
@@ -185,7 +203,7 @@ footer p { margin: 0; font-size: .9rem; }
   .proof-list, .principles, .experience-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 42rem) {
-  .hero, .assessment, .statement-copy, .service-grid, .principles, .experience-grid, .audience-grid, .faq {
+  .hero, .assessment, .design, .statement-copy, .service-grid, .principles, .experience-grid, .audience-grid, .faq {
     grid-template-columns: minmax(0, 1fr);
   }
   .hero-copy-block, .hero-signal { grid-area: auto; }
