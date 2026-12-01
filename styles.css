@@ -80,14 +80,25 @@ nav a + a::before {
 }
 
 main { width: min(75%, 67rem); margin-inline: auto; }
-main > section { margin-block: clamp(3.5rem, 9vw, 8rem); }
+main > section {
+  margin-block: 0;
+  padding-block: clamp(2.5rem, 5.5vw, 5rem);
+}
+main > section + section:not(.contact) {
+  border-top: 1px solid var(--line);
+}
+main > .capabilities,
+main > .assessment {
+  padding-inline: clamp(1rem, 3vw, 2.5rem);
+  background: var(--surface);
+}
 .hero, .assessment, .design {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, .95fr);
   align-items: center;
   gap: clamp(1.5rem, 5.5vw, 5rem);
 }
-.hero { margin-top: clamp(1.5rem, 4vw, 4rem); }
+.hero { padding-top: clamp(1.5rem, 4vw, 4rem); }
 .hero-copy-block { grid-column: 2; grid-row: 1; }
 .hero-signal {
   grid-column: 1;
@@ -152,10 +163,6 @@ p { margin: 0 0 1rem; }
   list-style: none;
 }
 .proof-list span { display: block; color: #d8d9e8; font-size: .9rem; }
-.design {
-  padding-block: clamp(1.25rem, 4vw, 3rem);
-  border-block: 2px solid var(--violet);
-}
 .design-example {
   padding: clamp(1rem, 3vw, 2rem);
   border: 2px solid var(--teal);
@@ -165,7 +172,11 @@ p { margin: 0 0 1rem; }
 .design-example ul { margin: 0; padding-inline-start: 1.25rem; }
 .design-example li + li { margin-top: .75rem; }
 .design-example li::marker { color: var(--coral); }
-.assessment { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); }
+.assessment {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  align-items: start;
+}
+.assessment .deliverable-panel { background: var(--background); }
 .assessment-fit { margin-top: 1.5rem; }
 .deliverable-panel, .service-card, .principles article, .experience-card, .team-model, .audience-grid article {
   padding: clamp(1rem, 3vw, 2rem);
@@ -183,7 +194,14 @@ p { margin: 0 0 1rem; }
 }
 .section-heading, .experience-heading { margin-bottom: 1.5rem; }
 .section-heading > p, .experience-heading > p { max-width: 60ch; }
+.service-group + .service-group { margin-top: 2.5rem; }
+.service-group h3 { margin-bottom: 1rem; }
+.service-card h4 { margin: 0 0 .65rem; font-size: 1.2rem; line-height: 1.3; }
 .service-card.featured { border-color: var(--teal); }
+.service-deliverables { color: var(--muted); margin-bottom: 0; }
+.service-deliverables strong { display: block; color: var(--text); }
+.service-card .text-link { display: inline-block; margin-top: .75rem; }
+.service-note { margin-block: 1.5rem 1rem; }
 .card-index { font-size: .85rem; font-weight: 700; }
 .text-link { font-weight: 700; text-underline-offset: .2em; }
 .principles, .experience-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
@@ -192,8 +210,9 @@ p { margin: 0 0 1rem; }
 .tags li { border: 1px solid var(--line); border-radius: 999px; padding: .15rem .55rem; font-size: .85rem; }
 .context-note, .contact-note { font-size: .9rem; color: var(--muted); }
 .faq-list details { border-bottom: 1px solid var(--line); }
-.faq-list summary { cursor: pointer; padding: .75rem 0; font-weight: 700; }
-.contact { padding: clamp(1.25rem, 4vw, 3.5rem); border: 2px solid var(--teal); border-radius: 1.25rem; }
+.faq-list summary { cursor: pointer; min-height: 44px; padding: .75rem .25rem; font-weight: 700; }
+.faq-list details[open] > p { margin: 0 .25rem 1rem; color: var(--muted); }
+main > .contact { margin-block: clamp(1rem, 3vw, 2rem) clamp(2.5rem, 5.5vw, 5rem); padding: clamp(1.25rem, 4vw, 3.5rem); border: 2px solid var(--teal); border-radius: 1.25rem; }
 .contact-note { margin-top: 1rem; }
 footer { border-top: 1px solid var(--line); }
 footer p { margin: 0; font-size: .9rem; }
