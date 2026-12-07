@@ -8,6 +8,7 @@
   --turquoise-accent: #32c9e9;
   --coral: #ed1d4a;
   --background: var(--navy);
+  --section-background: #131e54;
   --text: #fff;
   --muted: #d8d9e8;
   --surface: #0c164b;
@@ -18,6 +19,7 @@
 @media (prefers-color-scheme: light) {
   :root {
     --background: #fff;
+    --section-background: #ededf3;
     --text: var(--navy);
     --muted: #394165;
     --surface: #f5f4fa;
@@ -83,18 +85,21 @@ nav a + a::before {
   background: var(--coral);
 }
 
-main { width: min(75%, 67rem); margin-inline: auto; }
+main { --section-gutter: max(12.5%, (100% - 67rem) / 2); }
 main > section {
   margin-block: 0;
   padding-block: clamp(2.5rem, 5.5vw, 5rem);
+  padding-inline: var(--section-gutter);
 }
 main > section + section:not(.contact) {
   border-top: 1px solid var(--line);
 }
-main > .capabilities,
-main > .assessment {
-  padding-inline: clamp(1rem, 3vw, 2.5rem);
-  background: var(--surface);
+main > .section-band {
+  background: var(--section-background);
+}
+main > .section-band + .section-band {
+  border-top: 0;
+  padding-top: 0;
 }
 .hero, .assessment, .design {
   display: grid;
@@ -240,13 +245,13 @@ p { margin: 0 0 1rem; }
 .faq-list summary::marker { color: var(--coral); }
 .faq-list summary::-webkit-details-marker { color: var(--coral); }
 .faq-list details[open] > p { margin: 0 .25rem 1rem; color: var(--muted); }
-main > .contact { margin-block: clamp(1rem, 3vw, 2rem) clamp(2.5rem, 5.5vw, 5rem); padding: clamp(1.25rem, 4vw, 3.5rem); border: 2px solid var(--teal); border-radius: 1.25rem; }
+main > .contact { margin-block: clamp(1rem, 3vw, 2rem) clamp(2.5rem, 5.5vw, 5rem); margin-inline: var(--section-gutter); padding: clamp(1.25rem, 4vw, 3.5rem); border: 2px solid var(--teal); border-radius: 1.25rem; }
 .contact-note { margin-top: 1rem; }
 footer { border-top: 1px solid var(--line); }
 footer p { margin: 0; font-size: .9rem; }
 
 @media (max-width: 56rem) {
-  main { width: 89%; }
+  main { --section-gutter: 5.5%; }
   .proof-list, .principles, .experience-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 42rem) {
