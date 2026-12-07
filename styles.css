@@ -5,7 +5,7 @@
   --navy: #020a3b;
   --violet: #6f58c9;
   --teal: #1f848e;
-  --process-number-color: #32c9e9;
+  --turquoise-accent: #32c9e9;
   --coral: #ed1d4a;
   --background: var(--navy);
   --text: #fff;
@@ -23,7 +23,7 @@
     --surface: #f5f4fa;
     --line: #777298;
     --focus: #563ba9;
-    --process-number-color: var(--teal);
+    --turquoise-accent: var(--teal);
   }
 }
 
@@ -191,15 +191,24 @@ p { margin: 0 0 1rem; }
 .deliverable-panel ol, .process { list-style: none; padding: 0; margin: 0; }
 .deliverable-panel li, .process li { display: flex; gap: .8rem; padding: .75rem 0; border-top: 1px solid var(--line); }
 .deliverable-panel li p, .process li p { margin: .25rem 0 0; }
-.process {
-  --step-heading-size: clamp(1.13rem, 2vw, 1.55rem);
+.process, .audience-grid, .deliverable-panel {
+  --numbered-heading-size: clamp(1.13rem, 2vw, 1.55rem);
 }
-.process h3 { font-size: var(--step-heading-size); }
-.process-number {
+.process h3, .audience-grid h3 { font-size: var(--numbered-heading-size); }
+.deliverable-panel li strong {
+  display: block;
+  font-size: var(--numbered-heading-size);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+.process-number, .deliverable-number {
   flex: none;
   min-inline-size: 1ch;
-  color: var(--process-number-color);
-  font-size: calc(3 * var(--step-heading-size));
+}
+.audience-number { display: block; margin-bottom: .25rem; }
+.process-number, .audience-number, .deliverable-number {
+  color: var(--turquoise-accent);
+  font-size: calc(3 * var(--numbered-heading-size));
   font-weight: 700;
   line-height: 1;
   font-variant-numeric: tabular-nums;
@@ -224,10 +233,12 @@ p { margin: 0 0 1rem; }
 .principles, .experience-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .principles, .team-model { margin-top: 1.5rem; }
 .tags { display: flex; flex-wrap: wrap; gap: .35rem; list-style: none; padding: 0; }
-.tags li { border: 1px solid var(--line); border-radius: 999px; padding: .15rem .55rem; font-size: .85rem; }
+.tags li { border: 1px solid var(--turquoise-accent); border-radius: 999px; padding: .15rem .55rem; font-size: .85rem; }
 .context-note, .contact-note { font-size: .9rem; color: var(--muted); }
 .faq-list details { border-bottom: 1px solid var(--line); }
 .faq-list summary { cursor: pointer; min-height: 44px; padding: .75rem .25rem; font-weight: 700; }
+.faq-list summary::marker { color: var(--coral); }
+.faq-list summary::-webkit-details-marker { color: var(--coral); }
 .faq-list details[open] > p { margin: 0 .25rem 1rem; color: var(--muted); }
 main > .contact { margin-block: clamp(1rem, 3vw, 2rem) clamp(2.5rem, 5.5vw, 5rem); padding: clamp(1.25rem, 4vw, 3.5rem); border: 2px solid var(--teal); border-radius: 1.25rem; }
 .contact-note { margin-top: 1rem; }
