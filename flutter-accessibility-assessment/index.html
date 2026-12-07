@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TKKF1PGD9X"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-TKKF1PGD9X');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review a critical Flutter journey with Ally Studio and get evidence, remediation priorities, and a technical readout.">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:title" content="Flutter Mobile Accessibility Assessment | Ally Studio">
+  <meta property="og:description" content="Review a critical Flutter journey with Ally Studio and get evidence, remediation priorities, and a technical readout.">
+  <title>Flutter Mobile Accessibility Assessment | Ally Studio</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="../">
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="../assets/ally-logo.png">
+        <img src="../assets/ally-logo-dark.png" alt="Ally Studio" width="169" height="101">
+      </picture>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="../#about">About</a>
+      <a href="../#services">Services</a>
+      <a href="../#experience">Experience</a>
+      <a href="../flutter-accessibility-assessment/" aria-current="page">Assessment</a>
+      <a href="../#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="assessment section-band" id="assessment" aria-labelledby="assessment-title">
+      <div class="assessment-intro">
+        <p class="kicker">A clear first engagement</p>
+        <h1 id="assessment-title">Flutter Mobile Accessibility Assessment</h1>
+        <p>A focused engagement for teams that need to understand the accessibility of a Flutter product, establish priorities, and move from findings to implementation.</p>
+        <div class="assessment-fit">
+          <h2 class="panel-label">Best suited for</h2>
+          <ul>
+            <li>Products preparing for launch or an accessibility review</li>
+            <li>Teams with audit findings but unclear technical next steps</li>
+            <li>Organizations establishing an accessibility baseline</li>
+            <li>Flutter teams that need framework-specific guidance</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="deliverable-panel">
+        <h2 class="panel-label">What your team receives</h2>
+        <ol>
+          <li><span class="deliverable-number">1</span><div><strong>Scope and journey map</strong><p>Agreed platforms, flows, assistive technologies, test conditions, and success criteria.</p></div></li>
+          <li><span class="deliverable-number">2</span><div><strong>Evidence-based findings</strong><p>Reproduction steps, user impact, affected behavior, and supporting evidence.</p></div></li>
+          <li><span class="deliverable-number">3</span><div><strong>Prioritized remediation plan</strong><p>Severity, effort signals, dependencies, recommended order, and Flutter-specific direction.</p></div></li>
+          <li><span class="deliverable-number">4</span><div><strong>Technical readout</strong><p>A working session with Product, Design, QA, and Engineering to align on decisions.</p></div></li>
+          <li><span class="deliverable-number">5</span><div><strong>Optional implementation support</strong><p>Remediation, code review, component patterns, and regression validation.</p></div></li>
+        </ol>
+      </div>
+    </section>
+    <section class="detail-copy" aria-labelledby="scope-title">
+      <h2 id="scope-title">What we review</h2>
+      <p>We agree on a critical journey, such as sign-up or checkout, and the platforms it runs on. We look at how people navigate the flow, understand controls and feedback, and recover from errors. Depending on the scope, we test with VoiceOver on iOS, TalkBack on Android, and enlarged text.</p>
+      <h3>What to bring</h3>
+      <p>Share the journey you want to review, a test build or access to the app, and any test accounts or setup instructions. Existing findings and release deadlines help us agree on priorities.</p>
+    </section>
+    <section class="detail-copy" aria-labelledby="sample-title">
+      <p class="kicker">Illustrative assessment finding</p>
+      <h2 id="sample-title">A sign-up error goes unannounced</h2>
+      <dl class="finding">
+        <dt>Observed behavior</dt>
+        <dd>Submit the form with the email field empty. An inline error appears visually while screen reader focus stays on the submit button and the error goes unannounced.</dd>
+        <dt>User impact</dt>
+        <dd>A screen reader user may hear no explanation for why sign-up stopped or which field needs attention.</dd>
+        <dt>Recommended fix</dt>
+        <dd>Show a specific message by the email field, expose it to assistive technology, and guide focus to the first invalid field after submission. Preserve the other entries.</dd>
+        <dt>How to verify</dt>
+        <dd>With VoiceOver or TalkBack, submit the empty form. Check that you can locate the email field, hear what needs correcting, enter an email address, and submit successfully. Repeat with enlarged text to check that the message remains visible.</dd>
+      </dl>
+    </section>
+    <section class="section approach section-band" id="approach" aria-labelledby="approach-title">
+      <div class="section-heading">
+        <div>
+          <p class="kicker">How we work</p>
+          <h2 id="approach-title">From requirement to repeatable quality.</h2>
+        </div>
+        <p>Our spec-driven process makes accessibility visible before code is written and verifiable after it ships.</p>
+      </div>
+
+      <ol class="process" aria-label="Ally Studio delivery process">
+        <li><span class="process-number">1</span><div><h3>Understand</h3><p>Align on users, product goals, constraints, critical journeys, platforms, and current evidence.</p></div></li>
+        <li><span class="process-number">2</span><div><h3>Specify</h3><p>Prototype critical flows, define component states, and document testable accessibility criteria before implementation.</p></div></li>
+        <li><span class="process-number">3</span><div><h3>Build</h3><p>Implement maintainable components, semantic structure, resilient layouts, services, and state.</p></div></li>
+        <li><span class="process-number">4</span><div><h3>Validate</h3><p>Combine automated checks with VoiceOver, TalkBack, keyboard, scaling, and real interaction paths.</p></div></li>
+        <li><span class="process-number">5</span><div><h3>Enable</h3><p>Transfer decisions, patterns, test scenarios, and ownership so improvements remain sustainable.</p></div></li>
+      </ol>
+
+      <div class="principles" aria-label="Engineering principles">
+        <article><h3>Evidence over assumptions</h3><p>Findings connect observed behavior to user impact and a reproducible path.</p></article>
+        <article><h3>Platform-aware solutions</h3><p>We respect native expectations across iOS, Android, web, and assistive technologies.</p></article>
+        <article><h3>Maintainability matters</h3><p>A fix is only successful when the team can understand, test, and preserve it.</p></article>
+      </div>
+    </section>
+    <section class="section faq" aria-labelledby="faq-title">
+      <div class="faq-heading">
+        <h2 id="faq-title">Frequently asked questions</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>Can you improve the accessibility of an existing product?</summary>
+          <p>Yes. We can review a critical flow, audit a broader set of journeys, or work from findings you already have. We can also implement fixes with your team and retest the affected journeys.</p>
+        </details>
+        <details>
+          <summary>How does an engagement start?</summary>
+          <p>We start with a conversation about your product, priorities, and timeline. We then propose a scope with deliverables, responsibilities, and an estimate. We can lead a defined project or work alongside your team.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="assessment-contact-title">
+      <h2 id="assessment-contact-title">Discuss your Flutter assessment</h2>
+      <p>Tell us which journey you want to review and what prompted the assessment.</p>
+      <a class="button primary" href="mailto:contact@allystudio.io?subject=Flutter%20Accessibility%20Assessment">Ask about an assessment</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="../assets/ally-logo.png">
+        <img src="../assets/ally-logo-dark.png" alt="Ally Studio" width="169" height="101">
+      </picture>
+    </div>
+    <p>Accessible product design and engineering for mobile and cross-platform experiences.</p>
+    <p>© 2026 Ally Studio.</p>
+  </footer>
+</body>
+</html>
