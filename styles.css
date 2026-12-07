@@ -1,8 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400..700&display=swap');
+
 :root {
   color-scheme: dark light;
   --navy: #020a3b;
   --violet: #6f58c9;
   --teal: #1f848e;
+  --process-number-color: #32c9e9;
   --coral: #ed1d4a;
   --background: var(--navy);
   --text: #fff;
@@ -20,6 +23,7 @@
     --surface: #f5f4fa;
     --line: #777298;
     --focus: #563ba9;
+    --process-number-color: var(--teal);
   }
 }
 
@@ -28,7 +32,7 @@ body {
   margin: 0;
   background: var(--background);
   color: var(--text);
-  font: 1rem/1.55 Inter, system-ui, sans-serif;
+  font: 1rem/1.55 'Readex Pro', Verdana, sans-serif;
 }
 
 a { color: inherit; }
@@ -187,6 +191,19 @@ p { margin: 0 0 1rem; }
 .deliverable-panel ol, .process { list-style: none; padding: 0; margin: 0; }
 .deliverable-panel li, .process li { display: flex; gap: .8rem; padding: .75rem 0; border-top: 1px solid var(--line); }
 .deliverable-panel li p, .process li p { margin: .25rem 0 0; }
+.process {
+  --step-heading-size: clamp(1.13rem, 2vw, 1.55rem);
+}
+.process h3 { font-size: var(--step-heading-size); }
+.process-number {
+  flex: none;
+  min-inline-size: 1ch;
+  color: var(--process-number-color);
+  font-size: calc(3 * var(--step-heading-size));
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
 .statement-copy, .service-grid, .audience-grid, .faq {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
